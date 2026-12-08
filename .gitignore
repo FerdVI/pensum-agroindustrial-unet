@@ -1,0 +1,16 @@
+# Dependencies & build
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Editor & OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Personal documents & source reference files (never commit student data)
+Control de Estudios - Pregrado.PDF
+*.PDF
+imagen_2026-07-21_195909523-removebg-preview.png
